@@ -32,5 +32,4 @@ form.reset();
 successMessage.innerText = "❌ Server Error!";
 
 }
-
 });
